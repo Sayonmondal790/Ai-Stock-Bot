@@ -1,0 +1,14 @@
+# --- Protect Sensitive Data ---
+*.json
+.env
+*.log
+
+# --- Ignore Python Junk ---
+venv/
+__pycache__/
+*.pyc
+
+# --- Ignore System/IDE Files ---
+.vscode/
+.idea/
+.DS_Store
